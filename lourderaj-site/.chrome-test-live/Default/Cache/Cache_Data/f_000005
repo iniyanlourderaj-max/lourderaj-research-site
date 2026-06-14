@@ -1,0 +1,345 @@
+// juraj-site / src / data / publications.js
+export const publications = [
+	{
+		title: "Silver-Enabled Inverse Electron Demand Thermal Decarbonylative Skeletal Expansion: A New Gateway to the Synthesis of Multifunctionalized Quinoline",
+		authors: "R. Dutta, S. Joshi, A. Bhavani, S. S. Dutta, U. Lourderaj, P. C. Ravikumar",
+		journal: "Adv. Synth. Catal., 368, e70255 (2026)"
+	},
+	{
+		title: "Quantum Dynamics of C7N⁻ and C10H⁻ Anions in Collision with H2 at Interstellar Medium Conditions",
+		authors: "K. Giri, U. Lourderaj, S. Rana, L. González-Sánchez, A. M. Santa Daría, E. Yurtsever, N. Sathyamurthy, R. Wester, F. A. Gianturco",
+		journal: "J. Chem. Phys., 163, 164314 (2025)"
+	},
+	{
+		title: "Artificial Neural Networks Fitting of Potential Energy Curves and Surfaces: The 1/R Conundrum",
+		authors: "S. Rana, U. S. Manoj, U. Lourderaj, and N. Sathyamurthy",
+		journal: "J. Comput. Chem., 46, e70220 (2025)"
+	},
+	{
+		title: "Dynamical Insights into Denitrogenation of 1-pyrazoline: Exploring Pathways via Transition States and a Second-order Saddle",
+		authors: "R. Pradhan and U. Lourderaj",
+		journal: "Phys. Chem. Chem. Phys., 27, 12699 (2025) - 2025 PCCP HOT Articles"
+	},
+	{
+		title: "HFIP-Assisted Relay Proton Transfer Facilitates Conjugate Addition of Amines to Vinyl Heteroarenes",
+		authors: "A. Mahana, R. Pradhan, M. K. Sahu, U. Lourderaj, and C. Gunanathan",
+		journal: "Chem. Asian J., e00548 (2025)"
+	},
+	{
+		title: "Mechanisms and Dynamics of Halophilic Reaction between CH2CN⁻ and CCl4",
+		authors: "S. S. Dutta, S. Mitra, and U. Lourderaj",
+		journal: "Phys. Chem. Chem. Phys., 27, 7987 (2025)"
+	},
+	{
+		title: "Rovibrational Quenching Calculations of C2⁻ in Collision with H2",
+		authors: "K. Giri, B. Mant, F. A. Gianturco, R. Wester, J. Franz, R. Biswas, U. Lourderaj, and N. Sathyamurthy",
+		journal: "Phys. Rev. A, 111, 032817 (2025)"
+	},
+	{
+		title: "Unconventional Pathways in Nitrogen-Centered SN2 Reactions: From Roundabout to Hydride Transfer",
+		authors: "S. S. Dutta and U. Lourderaj",
+		journal: "J. Phys. Chem. A, 129, 1293 (2025)"
+	},
+	{
+		title: "Phosphasilene Mediated CO Activation and Deoxygenative Homo Coupling of CO Molecules in Reactions with Metal Carbonyls",
+		authors: "Z. Hendi, R. Pradhan, K. Rachuy, S. Mahmoudi, M. K. Pandey, S. K. Kushvaha, R. Herbst‐Irmer, U. Lourderaj, D. Stalke, and H. W. Roesky",
+		journal: "Chem. Sci., 15, 18888 (2024)"
+	},
+	{
+		title: "Collision Rate Coefficients for C7N⁻ and C10H⁻ with H2",
+		authors: "K. Giri, L. González-Sánchez, F. A. Gianturco, U. Lourderaj, A. Martín Daría, S. Rana, N. Sathyamurthy, E. Yurtsever, R. Wester",
+		journal: "MNRAS, 534, 1950 (2024)"
+	},
+	{
+		title: "Computational Studies of Nucleophilic Substitution at Nitrogen Center: Reactions of NH2Cl with HO⁻, CH3O⁻ and C2H5O⁻",
+		authors: "S. S. Dutta and U. Lourderaj",
+		journal: "ChemPhysChem, 25, e202400365 (2024)"
+	},
+	{
+		title: "Inelastic Scattering of Formaldehyde on Au (111) Surface",
+		authors: "R. Biswas and U. Lourderaj",
+		journal: "J. Chem. Phys., 160, 014702 (2024)"
+	},
+	{
+		title: "Computed Rotational Collision Rate Coefficients for Recently Detected Anionic Cyanopolyynes",
+		authors: "L. González-Sánchez, A. Veselinova, A. Martín Santa Daría, E. Yurtsever, R. Biswas, K. Giri, N. Sathyamurthy, U. Lourderaj, R. Wester, F. A. Gianturco",
+		journal: "ApJ, 960, 40 (2024)"
+	},
+	{
+		title: "An Improved Artificial Neural Network Fit of the Ab Initio Potential Energy Surface Points for HeH⁺ + H2 and its Ensuing Rigid Rotors Quantum Dynamics",
+		authors: "R. Biswas, F. A. Gianturco, K. Giri, L. González-Sánchez, U. Lourderaj, N. Sathyamurthy, E. Yurtsever",
+		journal: "AIChemistry, 1, 100017 (2023)"
+	},
+	{
+		title: "Butterfly Wing Type New Push–pull A–π–D–π–A Organic Fluorophore: Synthesis, Photophysical, DFT and Nonlinear Optical Property Studies",
+		authors: "A. Alagumalai, S. S. Sahu, U. Lourderaj, S. M. Vijayasayee, A. Krishnamoorthy, S. A. G. Thangavelu",
+		journal: "New J. Chem., 47, 17951 (2023)"
+	},
+	{
+		title: "Rotational State-changes in C5N⁻ by Collisions with He and H2",
+		authors: "R. Biswas, K. Giri, L. González-Sánchez, F. A. Gianturco, U. Lourderaj, N. Sathyamurthy, A. Veselinova, E. Yurtsever, and R. Wester",
+		journal: "MNRAS, 522, 5775 (2023)"
+	},
+	{
+		title: "[2+4] Cycloaddition Product of an Amidinate Substituted Dialumene with Toluene",
+		authors: "A. Kumar, K. Yadav, N. Graw, M. K. Pandey, R. Herbst‐Irmer, U. Lourderaj, D. Stalke, and H. W. Roesky",
+		journal: "Chem. Eur. J., e202300546 (2023)"
+	},
+	{
+		title: "Artificial Neural Networks and their Utility in Fitting Potential Energy Curves and Surfaces and Related Problems",
+		authors: "R. Biswas, U. Lourderaj, N. Sathyamurthy",
+		journal: "J. Chem. Sci., 135, 22 (2023) - Invited article"
+	},
+	{
+		title: "Dodging the Conventional Reactivity of o-Alkynylanilines under Gold Catalysis for Distal 7-endo-dig Cyclization",
+		authors: "M. Mandal, R. Pradhan, U. Lourderaj, and R. Balamurugan",
+		journal: "J. Org. Chem., 88, 2260 (2023)"
+	},
+	{
+		title: "Coordination and Stabilization of a Lithium Ion with a Silylene",
+		authors: "M. Nazish, C. M. Legendre, N. Graw, R. Herbst‐Irmer, D. Stalke, S. S. Dutta, U. Lourderaj, and H. W. Roesky",
+		journal: "Chem. Eur. J., 29, e202203528 (2023)"
+	},
+	{
+		title: "E-Z Isomerization in Guanidine: Second-order Saddle Dynamics, Non-statisticality, and Time-frequency Analysis",
+		authors: "R. Rashmi, P. Yadav, A. Seal, M. Paranjothy, and U. Lourderaj",
+		journal: "ChemPhysChem, 24, e202200640 (2023)"
+	},
+	{
+		title: "Impact of Lindeman and Related Theories: General Discussion",
+		authors: "Bodi et al",
+		journal: "Faraday Discuss., 238, 700 (2022)"
+	},
+	{
+		title: "The Reaction Step: General Discussion",
+		authors: "Burke et al",
+		journal: "Faraday Discuss., 238, 320 (2022)"
+	},
+	{
+		title: "Palladium-catalyzed Selective C–C Bond Cleavage and Stereoselective Alkenylation Between Cyclopropanol and 1, 3-diyne: One-Step Synthesis of Diverse Conjugated Enynes",
+		authors: "B. V. Pati, A. Ghosh, K. Yadav, S. K. Banjare, S. Pandey, U. Lourderaj, and P. C. Ravikumar",
+		journal: "Chem. Sci., 13, 2692 (2022)"
+	},
+	{
+		title: "Influence of Second-order Saddles on Reaction Mechanisms",
+		authors: "K. Yadav, R. Pradhan, and U. Lourderaj",
+		journal: "Faraday Discuss., 238, 183 (2022)"
+	},
+	{
+		title: "HeH⁺ Collisions with H2: Rotationally Inelastic Cross Sections and Rate Coefficients from Quantum Dynamics at Interstellar Temperatures",
+		authors: "K. Giri, L. González-Sánchez, R. Biswas, E. Yurtsever, F. Gianturco, N. Sathyamurthy, U. Lourderaj, and R. Wester",
+		journal: "J. Phys. Chem. A, 126, 2244 (2022)"
+	},
+	{
+		title: "Synthesis and Computational Aspects of Al(II)-Al(II) and Ga(II)-Ga(II) Dihalides based on an Amidinate Scaffold",
+		authors: "A. Kumar, S. Banerjee, N. Sharma, M. Nazish, N. Graw, R. Herbst-Irmer, D. Stalke, U. Lourderaj, and H. W. Roesky",
+		journal: "Dalton Trans., 51, 4898 (2022)"
+	},
+	{
+		title: "Stereomutation in Tetracoordinate Centers via Stabilization of Planar Tetracoordinated Systems",
+		authors: "K. Yadav, U. Lourderaj, and U. Deva Priyakumar",
+		journal: "Atoms, 9, 79 (2021) Special Issue: Planar Tetracoordinate Carbon - Fifty Years and Beyond"
+	},
+	{
+		title: "Second-order Saddle Dynamics in Isomerization Reaction",
+		authors: "R. Rashmi, K. Yadav, U. Lourderaj, and M. Paranjothy",
+		journal: "Regul. Chaotic Dyn., 26, 26 (2021) Special Issue (Eds. G. Ezra and S. Wiggins)"
+	},
+	{
+		title: "Mechanism and Dynamics of CH2NO2⁻ + CCl4 Halophilic Reaction",
+		authors: "S. Mitra, S. S. Dutta, N. Sharma, and U. Lourderaj",
+		journal: "Int. J. Mass Spectrom., 459, 116470 (2021)"
+	},
+	{
+		title: "Dynamics of a Gas phase SNAr Reaction: Non-concerted Mechanism Despite the Meisenheimer Complex being a Transition State",
+		authors: "N. Sharma, R. Biswas, and U. Lourderaj",
+		journal: "Phys. Chem. Chem. Phys., 22, 26562 (2020)"
+	},
+	{
+		title: "Transition between [R]- and [S]-Stereoisomers without Bond Breaking",
+		authors: "S. Ragunathan, K. Yadav, V. C. Rojisha, T. Jaganade, V. Prathyusha, S. Bikkina, U. Lourderaj, and U. D. Priyakumar",
+		journal: "Phys. Chem. Chem. Phys., 22, 14983 (2020)"
+	},
+	{
+		title: "Machine Learning in Chemical Dynamics",
+		authors: "R. Biswas, R. Rashmi and U. Lourderaj",
+		journal: "Resonance, 25, 59-75 (2020)"
+	},
+	{
+		title: "Computational Studies on the Excited-State Intramolecular Proton Transfer in Five-Membered-Ring Hydrogen-Bonded Systems",
+		authors: "R. Pradhan and U. Lourderaj",
+		journal: "Hydrogen-Bonding Research in Photochemistry, Photobiology, and Optoelectronic Materials Edited by Keli Han and Guangjiu Zhao, Chapter 7, 155-178 (2019)"
+	},
+	{
+		title: "Theoretical Investigation of the Isomerization Pathways of Diazenes: Torsion vs. Inversion",
+		authors: "A. Sindhu, R. Pradhan, U. Lourderaj, and M. Paranjothy",
+		journal: "Phys. Chem. Chem. Phys., 21, 15678 (2019)"
+	},
+	{
+		title: "Can Reactions Follow Non-traditional Second-order Saddle Pathways avoiding Transition States?",
+		authors: "R. Pradhan and U. Lourderaj",
+		journal: "Phys. Chem. Chem. Phys., 21, 12837 (2019) - 2019 PCCP HOT Articles"
+	},
+	{
+		title: "Quantum Chemical Investigation of the Thermal Denitrogenation of 1-Pyrazoline",
+		authors: "R. Pradhan, and U. Lourderaj",
+		journal: "Phys. Chem. Chem. Phys., 12, 27468 (2017)"
+	},
+	{
+		title: "Isolation and Characterization of Regioisomers of Pyrazole-Based Palladacycles and Their Use in α-Alkylation of Ketones Using Alcohols",
+		authors: "R. Mamidala, S. Samser, N. Sharma, U. Lourderaj, and K. Venkatasubbaiah",
+		journal: "Organometallics, 36, 3343 (2017)"
+	},
+	{
+		title: "Classical Dynamics Simulations of Dissociation of Protonated Tryptophan in the Gas Phase",
+		authors: "Y. Krishnan, N. Sharma, U. Lourderaj, and M. Paranjothy",
+		journal: "J. Phys. Chem. A, 121, 4389 (2017)"
+	},
+	{
+		title: "Time-Dependent Density Functional Theoretical Investigation of Photoinduced Excited-State Intramolecular Dual Proton Transfer in Diformyl Dipyrromethanes",
+		authors: "R. Pradhan, A. K. Harshan, G. S. K. Chandrika, A. Srinivasan, and U. Lourderaj",
+		journal: "J. Phys. Chem. A, 120, 9894 (2016)"
+	},
+	{
+		title: "Mechanisms and Dynamics of Protonation and Lithiation of Ferrocene",
+		authors: "N. Sharma, J. K. Ajay, K. Venkatasubbaiah, and U. Lourderaj",
+		journal: "Phys. Chem. Chem. Phys., 17, 22204 (2015)"
+	},
+	{
+		title: "Photoenolization via Excited State Double Proton Transfer Induces 'turn on' Fluorescence in Diformyl Diaryl Dipyrromethane",
+		authors: "K. C. G. Sreedevi, A. P. Thomas, K. H. Aparna, R. Pradhan, M. L. P. Reddy, U. Lourderaj, and A. Srinivasan",
+		journal: "Chem. Comm., 50, 8667 (2014)"
+	},
+	{
+		title: "The VENUS/NWChem Software Package. Tight Coupling between Chemical Dynamics Simulations and Electronic Structure Theory",
+		authors: "U. Lourderaj, R. Sun, S. C. Kohale, G. L. Barnes, W. A. de Jong, T. L. Windus, and W. L. Hase",
+		journal: "Comp. Phys. Comm., 185, 1074 (2014)"
+	},
+	{
+		title: "Modeling the Formaldehyde-Graphene Interaction Using a Formaldehyde-Pyrene System",
+		authors: "L. S. Dodda and U. Lourderaj",
+		journal: "Phys. Chem. Chem. Phys. 15, 17479 (2013)"
+	},
+	{
+		title: "Simulation Studies of the Cl⁻ + CH3I SN2 Nucleophilic Substitution Reaction: Comparison with Ion Imaging Experiments",
+		authors: "J. Zhang, U. Lourderaj, R. Sun, J. Mikosch, R. Wester, and W. L. Hase",
+		journal: "J. Chem. Phys., 138, 14308 (2013)"
+	},
+	{
+		title: "Chemical Dynamics Simulations of CO2 in the Ground and First Excited Bend States Colliding with a Perfluorinated Self-Assembled Monolayer",
+		authors: "J. J. Nogueira, S. A. Vazquez, U. Lourderaj, W. L. Hase, and E. Martinez-Nunez",
+		journal: "J. Phys. Chem. C., 114, 184455 (2010)"
+	},
+	{
+		title: "Higher-accuracy Schemes for Approximating the Hessian from Electronic Structure Calculations in Chemical Dynamics Simulations",
+		authors: "H. Wu, M. Rahman, J. Wang, U. Lourderaj, W. L. Hase, and Y. Zhuang",
+		journal: "J. Chem. Phys., 133, 074101 (2010)"
+	},
+	{
+		title: "Kinematically Complete Chemical Reaction Dynamics",
+		authors: "S. Trippel, M. Stei, R. Otto, P. Hlavenka, J. Mikosch, C. Eichhorn, U. Lourderaj, J. X. Zhang, W. L. Hase, M. Weidemüller, and R. Wester",
+		journal: "J. Phys.: Conf. Ser, 194, 012046 (2009)"
+	},
+	{
+		title: "Theoretical Investigation of Mechanisms for the Gas-Phase Unimolecular Decomposition of DMMP",
+		authors: "L. Yang, R. M. Shroll, J. Zhang, U. Lourderaj, W. L. Hase",
+		journal: "J. Phys. Chem. A, 113, 13762 (2009)"
+	},
+	{
+		title: "Cyclohexane Isomerization. Unimolecular Dynamics of the Twist Boat Intermediate",
+		authors: "K. Kakhiani, U. Lourderaj, W. Hu, D. Birney, and W. L. Hase",
+		journal: "J. Phys. Chem. A, 113, 4570 (2009)"
+	},
+	{
+		title: "A Ubiquitous Tool for Education in Chemical Dynamics Simulations",
+		authors: "Y. Zhuang, W. L. Hase, P. Khadka, U. Lourderaj, and S. Baidya",
+		journal: "Ubiquitous Learning: An International Journal, 1, 57 (2009)"
+	},
+	{
+		title: "Theoretical and Computational Studies of Non-RRKM Unimolecular Dynamics",
+		authors: "U. Lourderaj and W. L. Hase",
+		journal: "J. Phys. Chem. A, 113, 2236 (2009). Centennial Feature Article"
+	},
+	{
+		title: "Quantum Chemical Calculations of the Cl + CH3I Potential Energy Surface",
+		authors: "J. X. Zhang, U. Lourderaj, S. V. Addepalli, W. A. deJong, and W. L. Hase",
+		journal: "J. Phys. Chem. A, 113, 1976 (2009)"
+	},
+	{
+		title: "Potential Energy Surface and Unimolecular Dynamics of Stretched n-Butane",
+		authors: "U. Lourderaj, J. L. McAfee, and W. L. Hase",
+		journal: "J. Chem. Phys., 129, 094701 (2008)"
+	},
+	{
+		title: "A Grid-Based Cyber Infrastructure for High Performance Chemical Dynamics Simulations",
+		authors: "K. Prashant, Y. Zhuang, U. Lourderaj, and W. L. Hase",
+		journal: "Journal of Systemics, Cybernetics and Informatics, 6, 10 (2008)"
+	},
+	{
+		title: "Classical Trajectory Simulations of Post-Transition State Dynamics",
+		authors: "U. Lourderaj, K. Park, and W. L. Hase",
+		journal: "Int. Rev. Phys. Chem., 27, 361 (2008)"
+	},
+	{
+		title: "Chemical Dynamics Simulations of Energy Transfer in Collisions of Protonated Peptide-Ions with Perfluorinated Alkylthiol Self-Assembled Monolayer Surfaces",
+		authors: "L. Yang, O. A. Mazyar, U. Lourderaj, J. Wang, M. T. Rodgers, E. Martinez-Nunez, S. V. Addepalli, and W. L. Hase",
+		journal: "J. Phys. Chem. C, 112, 9377 (2008)"
+	},
+	{
+		title: "Imaging Nucleophilic Substitution Dynamics",
+		authors: "J. Mikosch, S. Trippel, C. Eichhorn, R. Otto, U. Lourderaj, J. X. Zhang, W. L. Hase, M. Weidemuller, and R. Wester",
+		journal: "Science, 319, 183 (2008)"
+	},
+	{
+		title: "Representing and Selecting Vibrational Angular Momentum States for Quasiclassical Trajectory Chemical Dynamics Simulations",
+		authors: "U. Lourderaj, E. Martinez-Nunez, and W. L. Hase",
+		journal: "J. Phys. Chem. A, 111, 10292 (2007)"
+	},
+	{
+		title: "A Direct Dynamics Trajectory Study of F⁻ + CH3OOH Reactive Collisions Reveals a Major Non-IRC Reaction Path",
+		authors: "J. G. Lopez, G. Vayner, U. Lourderaj, S. V. Addepalli, S. Kato, W. A. deJong, T. L. Windus, and W. L. Hase",
+		journal: "J. Am. Chem. Soc. 129, 9976 (2007)"
+	},
+	{
+		title: "Direct Dynamics Simulations using Hessian-based Predictor-corrector Integration Algorithms",
+		authors: "U. Lourderaj, K. Song, T. L. Windus, Y. Zhuang, and W. L. Hase",
+		journal: "J. Chem. Phys., 126, 044105 (2007)"
+	},
+	{
+		title: "Ab initio Quantum Chemical Investigation of the Ground and Excited States of Salicylic Acid Dimer",
+		authors: "S. Maheshwary, U. Lourderaj, and N. Sathyamurthy",
+		journal: "J. Phys. Chem. A, 110, 12662 (2006)"
+	},
+	{
+		title: "Ground and Excited states of the Monomer and Dimer of Certain Carboxylic Acids",
+		authors: "U. Lourderaj, K. Giri, and N. Sathyamurthy",
+		journal: "J. Phys. Chem. A, 110, 2709 (2006)"
+	},
+	{
+		title: "Determination of Stability and Degradation in Polysilanes by an Electronic Mechanism",
+		authors: "A. Sharma, U. Lourderaj, Deepak, and N. Sathyamurthy",
+		journal: "J. Phys. Chem. B, 110, 15860 (2005)"
+	},
+	{
+		title: "Ab initio Potential Energy Surface of HeF2 in its Ground Electronic State",
+		authors: "U. Lourderaj and N. Sathyamurthy",
+		journal: "Chem. Phys., 308, 277 (2005)"
+	},
+	{
+		title: "Stability in Polysilanes for Light Emitting Diodes",
+		authors: "A. Sharma, U. Lourderaj, Deepak, N. Sathyamurthy, and M. Katiyar",
+		journal: "Comp. Mat. Sci., 33, 206 (2005)"
+	},
+	{
+		title: "Conformational Control and Photoenolization of Pyridine-3-carboxaldehydes in the Solid State: Stabilization of Photoenols via Hydrogen Bonding and Electronic Control",
+		authors: "P. Mal, U. Lourderaj, Parveen, P. Venugopalan, J. N. Moorthy, and N. Sathyamurthy",
+		journal: "J. Org. Chem., 68, 3446 (2003)"
+	},
+	{
+		title: "Time-dependent Density Functional Theoretical Study of Low Lying Excited States of F2",
+		authors: "U. Lourderaj, Manoj K. Harbola and N. Sathyamurthy",
+		journal: "Chem. Phys. Lett., 88, 366 (2002)"
+	}
+];
+
+//# sourceMappingURL=data:application/json;base64,eyJtYXBwaW5ncyI6IjtBQUVBLE9BQU8sTUFBTSxlQUFlO0NBQzFCO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0NBQ0E7RUFDRSxPQUFPO0VBQ1AsU0FBUztFQUNULFNBQVM7Q0FDWDtDQUNBO0VBQ0UsT0FBTztFQUNQLFNBQVM7RUFDVCxTQUFTO0NBQ1g7Q0FDQTtFQUNFLE9BQU87RUFDUCxTQUFTO0VBQ1QsU0FBUztDQUNYO0FBQ0YiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsicHVibGljYXRpb25zLmpzIl0sInZlcnNpb24iOjMsInNvdXJjZXNDb250ZW50IjpbIi8vIGp1cmFqLXNpdGUgLyBzcmMgLyBkYXRhIC8gcHVibGljYXRpb25zLmpzXG5cbmV4cG9ydCBjb25zdCBwdWJsaWNhdGlvbnMgPSBbXG4gIHtcbiAgICB0aXRsZTogXCJTaWx2ZXItRW5hYmxlZCBJbnZlcnNlIEVsZWN0cm9uIERlbWFuZCBUaGVybWFsIERlY2FyYm9ueWxhdGl2ZSBTa2VsZXRhbCBFeHBhbnNpb246IEEgTmV3IEdhdGV3YXkgdG8gdGhlIFN5bnRoZXNpcyBvZiBNdWx0aWZ1bmN0aW9uYWxpemVkIFF1aW5vbGluZVwiLFxuICAgIGF1dGhvcnM6IFwiUi4gRHV0dGEsIFMuIEpvc2hpLCBBLiBCaGF2YW5pLCBTLiBTLiBEdXR0YSwgVS4gTG91cmRlcmFqLCBQLiBDLiBSYXZpa3VtYXJcIixcbiAgICBqb3VybmFsOiBcIkFkdi4gU3ludGguIENhdGFsLiwgMzY4LCBlNzAyNTUgKDIwMjYpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIlF1YW50dW0gRHluYW1pY3Mgb2YgQzdO4oG7IGFuZCBDMTBI4oG7IEFuaW9ucyBpbiBDb2xsaXNpb24gd2l0aCBIMiBhdCBJbnRlcnN0ZWxsYXIgTWVkaXVtIENvbmRpdGlvbnNcIixcbiAgICBhdXRob3JzOiBcIksuIEdpcmksIFUuIExvdXJkZXJhaiwgUy4gUmFuYSwgTC4gR29uesOhbGV6LVPDoW5jaGV6LCBBLiBNLiBTYW50YSBEYXLDrWEsIEUuIFl1cnRzZXZlciwgTi4gU2F0aHlhbXVydGh5LCBSLiBXZXN0ZXIsIEYuIEEuIEdpYW50dXJjb1wiLFxuICAgIGpvdXJuYWw6IFwiSi4gQ2hlbS4gUGh5cy4sIDE2MywgMTY0MzE0ICgyMDI1KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJBcnRpZmljaWFsIE5ldXJhbCBOZXR3b3JrcyBGaXR0aW5nIG9mIFBvdGVudGlhbCBFbmVyZ3kgQ3VydmVzIGFuZCBTdXJmYWNlczogVGhlIDEvUiBDb251bmRydW1cIixcbiAgICBhdXRob3JzOiBcIlMuIFJhbmEsIFUuIFMuIE1hbm9qLCBVLiBMb3VyZGVyYWosIGFuZCBOLiBTYXRoeWFtdXJ0aHlcIixcbiAgICBqb3VybmFsOiBcIkouIENvbXB1dC4gQ2hlbS4sIDQ2LCBlNzAyMjAgKDIwMjUpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkR5bmFtaWNhbCBJbnNpZ2h0cyBpbnRvIERlbml0cm9nZW5hdGlvbiBvZiAxLXB5cmF6b2xpbmU6IEV4cGxvcmluZyBQYXRod2F5cyB2aWEgVHJhbnNpdGlvbiBTdGF0ZXMgYW5kIGEgU2Vjb25kLW9yZGVyIFNhZGRsZVwiLFxuICAgIGF1dGhvcnM6IFwiUi4gUHJhZGhhbiBhbmQgVS4gTG91cmRlcmFqXCIsXG4gICAgam91cm5hbDogXCJQaHlzLiBDaGVtLiBDaGVtLiBQaHlzLiwgMjcsIDEyNjk5ICgyMDI1KSAtIDIwMjUgUENDUCBIT1QgQXJ0aWNsZXNcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiSEZJUC1Bc3Npc3RlZCBSZWxheSBQcm90b24gVHJhbnNmZXIgRmFjaWxpdGF0ZXMgQ29uanVnYXRlIEFkZGl0aW9uIG9mIEFtaW5lcyB0byBWaW55bCBIZXRlcm9hcmVuZXNcIixcbiAgICBhdXRob3JzOiBcIkEuIE1haGFuYSwgUi4gUHJhZGhhbiwgTS4gSy4gU2FodSwgVS4gTG91cmRlcmFqLCBhbmQgQy4gR3VuYW5hdGhhblwiLFxuICAgIGpvdXJuYWw6IFwiQ2hlbS4gQXNpYW4gSi4sIGUwMDU0OCAoMjAyNSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiTWVjaGFuaXNtcyBhbmQgRHluYW1pY3Mgb2YgSGFsb3BoaWxpYyBSZWFjdGlvbiBiZXR3ZWVuIENIMkNO4oG7IGFuZCBDQ2w0XCIsXG4gICAgYXV0aG9yczogXCJTLiBTLiBEdXR0YSwgUy4gTWl0cmEsIGFuZCBVLiBMb3VyZGVyYWpcIixcbiAgICBqb3VybmFsOiBcIlBoeXMuIENoZW0uIENoZW0uIFBoeXMuLCAyNywgNzk4NyAoMjAyNSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiUm92aWJyYXRpb25hbCBRdWVuY2hpbmcgQ2FsY3VsYXRpb25zIG9mIEMy4oG7IGluIENvbGxpc2lvbiB3aXRoIEgyXCIsXG4gICAgYXV0aG9yczogXCJLLiBHaXJpLCBCLiBNYW50LCBGLiBBLiBHaWFudHVyY28sIFIuIFdlc3RlciwgSi4gRnJhbnosIFIuIEJpc3dhcywgVS4gTG91cmRlcmFqLCBhbmQgTi4gU2F0aHlhbXVydGh5XCIsXG4gICAgam91cm5hbDogXCJQaHlzLiBSZXYuIEEsIDExMSwgMDMyODE3ICgyMDI1KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJVbmNvbnZlbnRpb25hbCBQYXRod2F5cyBpbiBOaXRyb2dlbi1DZW50ZXJlZCBTTjIgUmVhY3Rpb25zOiBGcm9tIFJvdW5kYWJvdXQgdG8gSHlkcmlkZSBUcmFuc2ZlclwiLFxuICAgIGF1dGhvcnM6IFwiUy4gUy4gRHV0dGEgYW5kIFUuIExvdXJkZXJhalwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQSwgMTI5LCAxMjkzICgyMDI1KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJQaG9zcGhhc2lsZW5lIE1lZGlhdGVkIENPIEFjdGl2YXRpb24gYW5kIERlb3h5Z2VuYXRpdmUgSG9tbyBDb3VwbGluZyBvZiBDTyBNb2xlY3VsZXMgaW4gUmVhY3Rpb25zIHdpdGggTWV0YWwgQ2FyYm9ueWxzXCIsXG4gICAgYXV0aG9yczogXCJaLiBIZW5kaSwgUi4gUHJhZGhhbiwgSy4gUmFjaHV5LCBTLiBNYWhtb3VkaSwgTS4gSy4gUGFuZGV5LCBTLiBLLiBLdXNodmFoYSwgUi4gSGVyYnN04oCQSXJtZXIsIFUuIExvdXJkZXJhaiwgRC4gU3RhbGtlLCBhbmQgSC4gVy4gUm9lc2t5XCIsXG4gICAgam91cm5hbDogXCJDaGVtLiBTY2kuLCAxNSwgMTg4ODggKDIwMjQpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkNvbGxpc2lvbiBSYXRlIENvZWZmaWNpZW50cyBmb3IgQzdO4oG7IGFuZCBDMTBI4oG7IHdpdGggSDJcIixcbiAgICBhdXRob3JzOiBcIksuIEdpcmksIEwuIEdvbnrDoWxlei1Tw6FuY2hleiwgRi4gQS4gR2lhbnR1cmNvLCBVLiBMb3VyZGVyYWosIEEuIE1hcnTDrW4gRGFyw61hLCBTLiBSYW5hLCBOLiBTYXRoeWFtdXJ0aHksIEUuIFl1cnRzZXZlciwgUi4gV2VzdGVyXCIsXG4gICAgam91cm5hbDogXCJNTlJBUywgNTM0LCAxOTUwICgyMDI0KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJDb21wdXRhdGlvbmFsIFN0dWRpZXMgb2YgTnVjbGVvcGhpbGljIFN1YnN0aXR1dGlvbiBhdCBOaXRyb2dlbiBDZW50ZXI6IFJlYWN0aW9ucyBvZiBOSDJDbCB3aXRoIEhP4oG7LCBDSDNP4oG7IGFuZCBDMkg1T+KBu1wiLFxuICAgIGF1dGhvcnM6IFwiUy4gUy4gRHV0dGEgYW5kIFUuIExvdXJkZXJhalwiLFxuICAgIGpvdXJuYWw6IFwiQ2hlbVBoeXNDaGVtLCAyNSwgZTIwMjQwMDM2NSAoMjAyNClcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiSW5lbGFzdGljIFNjYXR0ZXJpbmcgb2YgRm9ybWFsZGVoeWRlIG9uIEF1ICgxMTEpIFN1cmZhY2VcIixcbiAgICBhdXRob3JzOiBcIlIuIEJpc3dhcyBhbmQgVS4gTG91cmRlcmFqXCIsXG4gICAgam91cm5hbDogXCJKLiBDaGVtLiBQaHlzLiwgMTYwLCAwMTQ3MDIgKDIwMjQpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkNvbXB1dGVkIFJvdGF0aW9uYWwgQ29sbGlzaW9uIFJhdGUgQ29lZmZpY2llbnRzIGZvciBSZWNlbnRseSBEZXRlY3RlZCBBbmlvbmljIEN5YW5vcG9seXluZXNcIixcbiAgICBhdXRob3JzOiBcIkwuIEdvbnrDoWxlei1Tw6FuY2hleiwgQS4gVmVzZWxpbm92YSwgQS4gTWFydMOtbiBTYW50YSBEYXLDrWEsIEUuIFl1cnRzZXZlciwgUi4gQmlzd2FzLCBLLiBHaXJpLCBOLiBTYXRoeWFtdXJ0aHksIFUuIExvdXJkZXJhaiwgUi4gV2VzdGVyLCBGLiBBLiBHaWFudHVyY29cIixcbiAgICBqb3VybmFsOiBcIkFwSiwgOTYwLCA0MCAoMjAyNClcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQW4gSW1wcm92ZWQgQXJ0aWZpY2lhbCBOZXVyYWwgTmV0d29yayBGaXQgb2YgdGhlIEFiIEluaXRpbyBQb3RlbnRpYWwgRW5lcmd5IFN1cmZhY2UgUG9pbnRzIGZvciBIZUjigbogKyBIMiBhbmQgaXRzIEVuc3VpbmcgUmlnaWQgUm90b3JzIFF1YW50dW0gRHluYW1pY3NcIixcbiAgICBhdXRob3JzOiBcIlIuIEJpc3dhcywgRi4gQS4gR2lhbnR1cmNvLCBLLiBHaXJpLCBMLiBHb256w6FsZXotU8OhbmNoZXosIFUuIExvdXJkZXJhaiwgTi4gU2F0aHlhbXVydGh5LCBFLiBZdXJ0c2V2ZXJcIixcbiAgICBqb3VybmFsOiBcIkFJQ2hlbWlzdHJ5LCAxLCAxMDAwMTcgKDIwMjMpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkJ1dHRlcmZseSBXaW5nIFR5cGUgTmV3IFB1c2jigJNwdWxsIEHigJPPgOKAk0TigJPPgOKAk0EgT3JnYW5pYyBGbHVvcm9waG9yZTogU3ludGhlc2lzLCBQaG90b3BoeXNpY2FsLCBERlQgYW5kIE5vbmxpbmVhciBPcHRpY2FsIFByb3BlcnR5IFN0dWRpZXNcIixcbiAgICBhdXRob3JzOiBcIkEuIEFsYWd1bWFsYWksIFMuIFMuIFNhaHUsIFUuIExvdXJkZXJhaiwgUy4gTS4gVmlqYXlhc2F5ZWUsIEEuIEtyaXNobmFtb29ydGh5LCBTLiBBLiBHLiBUaGFuZ2F2ZWx1XCIsXG4gICAgam91cm5hbDogXCJOZXcgSi4gQ2hlbS4sIDQ3LCAxNzk1MSAoMjAyMylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiUm90YXRpb25hbCBTdGF0ZS1jaGFuZ2VzIGluIEM1TuKBuyBieSBDb2xsaXNpb25zIHdpdGggSGUgYW5kIEgyXCIsXG4gICAgYXV0aG9yczogXCJSLiBCaXN3YXMsIEsuIEdpcmksIEwuIEdvbnrDoWxlei1Tw6FuY2hleiwgRi4gQS4gR2lhbnR1cmNvLCBVLiBMb3VyZGVyYWosIE4uIFNhdGh5YW11cnRoeSwgQS4gVmVzZWxpbm92YSwgRS4gWXVydHNldmVyLCBhbmQgUi4gV2VzdGVyXCIsXG4gICAgam91cm5hbDogXCJNTlJBUywgNTIyLCA1Nzc1ICgyMDIzKVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJbMis0XSBDeWNsb2FkZGl0aW9uIFByb2R1Y3Qgb2YgYW4gQW1pZGluYXRlIFN1YnN0aXR1dGVkIERpYWx1bWVuZSB3aXRoIFRvbHVlbmVcIixcbiAgICBhdXRob3JzOiBcIkEuIEt1bWFyLCBLLiBZYWRhdiwgTi4gR3JhdywgTS4gSy4gUGFuZGV5LCBSLiBIZXJic3TigJBJcm1lciwgVS4gTG91cmRlcmFqLCBELiBTdGFsa2UsIGFuZCBILiBXLiBSb2Vza3lcIixcbiAgICBqb3VybmFsOiBcIkNoZW0uIEV1ci4gSi4sIGUyMDIzMDA1NDYgKDIwMjMpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkFydGlmaWNpYWwgTmV1cmFsIE5ldHdvcmtzIGFuZCB0aGVpciBVdGlsaXR5IGluIEZpdHRpbmcgUG90ZW50aWFsIEVuZXJneSBDdXJ2ZXMgYW5kIFN1cmZhY2VzIGFuZCBSZWxhdGVkIFByb2JsZW1zXCIsXG4gICAgYXV0aG9yczogXCJSLiBCaXN3YXMsIFUuIExvdXJkZXJhaiwgTi4gU2F0aHlhbXVydGh5XCIsXG4gICAgam91cm5hbDogXCJKLiBDaGVtLiBTY2kuLCAxMzUsIDIyICgyMDIzKSAtIEludml0ZWQgYXJ0aWNsZVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJEb2RnaW5nIHRoZSBDb252ZW50aW9uYWwgUmVhY3Rpdml0eSBvZiBvLUFsa3lueWxhbmlsaW5lcyB1bmRlciBHb2xkIENhdGFseXNpcyBmb3IgRGlzdGFsIDctZW5kby1kaWcgQ3ljbGl6YXRpb25cIixcbiAgICBhdXRob3JzOiBcIk0uIE1hbmRhbCwgUi4gUHJhZGhhbiwgVS4gTG91cmRlcmFqLCBhbmQgUi4gQmFsYW11cnVnYW5cIixcbiAgICBqb3VybmFsOiBcIkouIE9yZy4gQ2hlbS4sIDg4LCAyMjYwICgyMDIzKVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJDb29yZGluYXRpb24gYW5kIFN0YWJpbGl6YXRpb24gb2YgYSBMaXRoaXVtIElvbiB3aXRoIGEgU2lseWxlbmVcIixcbiAgICBhdXRob3JzOiBcIk0uIE5hemlzaCwgQy4gTS4gTGVnZW5kcmUsIE4uIEdyYXcsIFIuIEhlcmJzdOKAkElybWVyLCBELiBTdGFsa2UsIFMuIFMuIER1dHRhLCBVLiBMb3VyZGVyYWosIGFuZCBILiBXLiBSb2Vza3lcIixcbiAgICBqb3VybmFsOiBcIkNoZW0uIEV1ci4gSi4sIDI5LCBlMjAyMjAzNTI4ICgyMDIzKVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJFLVogSXNvbWVyaXphdGlvbiBpbiBHdWFuaWRpbmU6IFNlY29uZC1vcmRlciBTYWRkbGUgRHluYW1pY3MsIE5vbi1zdGF0aXN0aWNhbGl0eSwgYW5kIFRpbWUtZnJlcXVlbmN5IEFuYWx5c2lzXCIsXG4gICAgYXV0aG9yczogXCJSLiBSYXNobWksIFAuIFlhZGF2LCBBLiBTZWFsLCBNLiBQYXJhbmpvdGh5LCBhbmQgVS4gTG91cmRlcmFqXCIsXG4gICAgam91cm5hbDogXCJDaGVtUGh5c0NoZW0sIDI0LCBlMjAyMjAwNjQwICgyMDIzKVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJJbXBhY3Qgb2YgTGluZGVtYW4gYW5kIFJlbGF0ZWQgVGhlb3JpZXM6IEdlbmVyYWwgRGlzY3Vzc2lvblwiLFxuICAgIGF1dGhvcnM6IFwiQm9kaSBldCBhbFwiLFxuICAgIGpvdXJuYWw6IFwiRmFyYWRheSBEaXNjdXNzLiwgMjM4LCA3MDAgKDIwMjIpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIlRoZSBSZWFjdGlvbiBTdGVwOiBHZW5lcmFsIERpc2N1c3Npb25cIixcbiAgICBhdXRob3JzOiBcIkJ1cmtlIGV0IGFsXCIsXG4gICAgam91cm5hbDogXCJGYXJhZGF5IERpc2N1c3MuLCAyMzgsIDMyMCAoMjAyMilcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiUGFsbGFkaXVtLWNhdGFseXplZCBTZWxlY3RpdmUgQ+KAk0MgQm9uZCBDbGVhdmFnZSBhbmQgU3RlcmVvc2VsZWN0aXZlIEFsa2VueWxhdGlvbiBCZXR3ZWVuIEN5Y2xvcHJvcGFub2wgYW5kIDEsIDMtZGl5bmU6IE9uZS1TdGVwIFN5bnRoZXNpcyBvZiBEaXZlcnNlIENvbmp1Z2F0ZWQgRW55bmVzXCIsXG4gICAgYXV0aG9yczogXCJCLiBWLiBQYXRpLCBBLiBHaG9zaCwgSy4gWWFkYXYsIFMuIEsuIEJhbmphcmUsIFMuIFBhbmRleSwgVS4gTG91cmRlcmFqLCBhbmQgUC4gQy4gUmF2aWt1bWFyXCIsXG4gICAgam91cm5hbDogXCJDaGVtLiBTY2kuLCAxMywgMjY5MiAoMjAyMilcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiSW5mbHVlbmNlIG9mIFNlY29uZC1vcmRlciBTYWRkbGVzIG9uIFJlYWN0aW9uIE1lY2hhbmlzbXNcIixcbiAgICBhdXRob3JzOiBcIksuIFlhZGF2LCBSLiBQcmFkaGFuLCBhbmQgVS4gTG91cmRlcmFqXCIsXG4gICAgam91cm5hbDogXCJGYXJhZGF5IERpc2N1c3MuLCAyMzgsIDE4MyAoMjAyMilcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiSGVI4oG6IENvbGxpc2lvbnMgd2l0aCBIMjogUm90YXRpb25hbGx5IEluZWxhc3RpYyBDcm9zcyBTZWN0aW9ucyBhbmQgUmF0ZSBDb2VmZmljaWVudHMgZnJvbSBRdWFudHVtIER5bmFtaWNzIGF0IEludGVyc3RlbGxhciBUZW1wZXJhdHVyZXNcIixcbiAgICBhdXRob3JzOiBcIksuIEdpcmksIEwuIEdvbnrDoWxlei1Tw6FuY2hleiwgUi4gQmlzd2FzLCBFLiBZdXJ0c2V2ZXIsIEYuIEdpYW50dXJjbywgTi4gU2F0aHlhbXVydGh5LCBVLiBMb3VyZGVyYWosIGFuZCBSLiBXZXN0ZXJcIixcbiAgICBqb3VybmFsOiBcIkouIFBoeXMuIENoZW0uIEEsIDEyNiwgMjI0NCAoMjAyMilcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiU3ludGhlc2lzIGFuZCBDb21wdXRhdGlvbmFsIEFzcGVjdHMgb2YgQWwoSUkpLUFsKElJKSBhbmQgR2EoSUkpLUdhKElJKSBEaWhhbGlkZXMgYmFzZWQgb24gYW4gQW1pZGluYXRlIFNjYWZmb2xkXCIsXG4gICAgYXV0aG9yczogXCJBLiBLdW1hciwgUy4gQmFuZXJqZWUsIE4uIFNoYXJtYSwgTS4gTmF6aXNoLCBOLiBHcmF3LCBSLiBIZXJic3QtSXJtZXIsIEQuIFN0YWxrZSwgVS4gTG91cmRlcmFqLCBhbmQgSC4gVy4gUm9lc2t5XCIsXG4gICAgam91cm5hbDogXCJEYWx0b24gVHJhbnMuLCA1MSwgNDg5OCAoMjAyMilcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiU3RlcmVvbXV0YXRpb24gaW4gVGV0cmFjb29yZGluYXRlIENlbnRlcnMgdmlhIFN0YWJpbGl6YXRpb24gb2YgUGxhbmFyIFRldHJhY29vcmRpbmF0ZWQgU3lzdGVtc1wiLFxuICAgIGF1dGhvcnM6IFwiSy4gWWFkYXYsIFUuIExvdXJkZXJhaiwgYW5kIFUuIERldmEgUHJpeWFrdW1hclwiLFxuICAgIGpvdXJuYWw6IFwiQXRvbXMsIDksIDc5ICgyMDIxKSBTcGVjaWFsIElzc3VlOiBQbGFuYXIgVGV0cmFjb29yZGluYXRlIENhcmJvbiAtIEZpZnR5IFllYXJzIGFuZCBCZXlvbmRcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiU2Vjb25kLW9yZGVyIFNhZGRsZSBEeW5hbWljcyBpbiBJc29tZXJpemF0aW9uIFJlYWN0aW9uXCIsXG4gICAgYXV0aG9yczogXCJSLiBSYXNobWksIEsuIFlhZGF2LCBVLiBMb3VyZGVyYWosIGFuZCBNLiBQYXJhbmpvdGh5XCIsXG4gICAgam91cm5hbDogXCJSZWd1bC4gQ2hhb3RpYyBEeW4uLCAyNiwgMjYgKDIwMjEpIFNwZWNpYWwgSXNzdWUgKEVkcy4gRy4gRXpyYSBhbmQgUy4gV2lnZ2lucylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiTWVjaGFuaXNtIGFuZCBEeW5hbWljcyBvZiBDSDJOTzLigbsgKyBDQ2w0IEhhbG9waGlsaWMgUmVhY3Rpb25cIixcbiAgICBhdXRob3JzOiBcIlMuIE1pdHJhLCBTLiBTLiBEdXR0YSwgTi4gU2hhcm1hLCBhbmQgVS4gTG91cmRlcmFqXCIsXG4gICAgam91cm5hbDogXCJJbnQuIEouIE1hc3MgU3BlY3Ryb20uLCA0NTksIDExNjQ3MCAoMjAyMSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiRHluYW1pY3Mgb2YgYSBHYXMgcGhhc2UgU05BciBSZWFjdGlvbjogTm9uLWNvbmNlcnRlZCBNZWNoYW5pc20gRGVzcGl0ZSB0aGUgTWVpc2VuaGVpbWVyIENvbXBsZXggYmVpbmcgYSBUcmFuc2l0aW9uIFN0YXRlXCIsXG4gICAgYXV0aG9yczogXCJOLiBTaGFybWEsIFIuIEJpc3dhcywgYW5kIFUuIExvdXJkZXJhalwiLFxuICAgIGpvdXJuYWw6IFwiUGh5cy4gQ2hlbS4gQ2hlbS4gUGh5cy4sIDIyLCAyNjU2MiAoMjAyMClcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiVHJhbnNpdGlvbiBiZXR3ZWVuIFtSXS0gYW5kIFtTXS1TdGVyZW9pc29tZXJzIHdpdGhvdXQgQm9uZCBCcmVha2luZ1wiLFxuICAgIGF1dGhvcnM6IFwiUy4gUmFndW5hdGhhbiwgSy4gWWFkYXYsIFYuIEMuIFJvamlzaGEsIFQuIEphZ2FuYWRlLCBWLiBQcmF0aHl1c2hhLCBTLiBCaWtraW5hLCBVLiBMb3VyZGVyYWosIGFuZCBVLiBELiBQcml5YWt1bWFyXCIsXG4gICAgam91cm5hbDogXCJQaHlzLiBDaGVtLiBDaGVtLiBQaHlzLiwgMjIsIDE0OTgzICgyMDIwKVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJNYWNoaW5lIExlYXJuaW5nIGluIENoZW1pY2FsIER5bmFtaWNzXCIsXG4gICAgYXV0aG9yczogXCJSLiBCaXN3YXMsIFIuIFJhc2htaSBhbmQgVS4gTG91cmRlcmFqXCIsXG4gICAgam91cm5hbDogXCJSZXNvbmFuY2UsIDI1LCA1OS03NSAoMjAyMClcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQ29tcHV0YXRpb25hbCBTdHVkaWVzIG9uIHRoZSBFeGNpdGVkLVN0YXRlIEludHJhbW9sZWN1bGFyIFByb3RvbiBUcmFuc2ZlciBpbiBGaXZlLU1lbWJlcmVkLVJpbmcgSHlkcm9nZW4tQm9uZGVkIFN5c3RlbXNcIixcbiAgICBhdXRob3JzOiBcIlIuIFByYWRoYW4gYW5kIFUuIExvdXJkZXJhalwiLFxuICAgIGpvdXJuYWw6IFwiSHlkcm9nZW4tQm9uZGluZyBSZXNlYXJjaCBpbiBQaG90b2NoZW1pc3RyeSwgUGhvdG9iaW9sb2d5LCBhbmQgT3B0b2VsZWN0cm9uaWMgTWF0ZXJpYWxzIEVkaXRlZCBieSBLZWxpIEhhbiBhbmQgR3VhbmdqaXUgWmhhbywgQ2hhcHRlciA3LCAxNTUtMTc4ICgyMDE5KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJUaGVvcmV0aWNhbCBJbnZlc3RpZ2F0aW9uIG9mIHRoZSBJc29tZXJpemF0aW9uIFBhdGh3YXlzIG9mIERpYXplbmVzOiBUb3JzaW9uIHZzLiBJbnZlcnNpb25cIixcbiAgICBhdXRob3JzOiBcIkEuIFNpbmRodSwgUi4gUHJhZGhhbiwgVS4gTG91cmRlcmFqLCBhbmQgTS4gUGFyYW5qb3RoeVwiLFxuICAgIGpvdXJuYWw6IFwiUGh5cy4gQ2hlbS4gQ2hlbS4gUGh5cy4sIDIxLCAxNTY3OCAoMjAxOSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQ2FuIFJlYWN0aW9ucyBGb2xsb3cgTm9uLXRyYWRpdGlvbmFsIFNlY29uZC1vcmRlciBTYWRkbGUgUGF0aHdheXMgYXZvaWRpbmcgVHJhbnNpdGlvbiBTdGF0ZXM/XCIsXG4gICAgYXV0aG9yczogXCJSLiBQcmFkaGFuIGFuZCBVLiBMb3VyZGVyYWpcIixcbiAgICBqb3VybmFsOiBcIlBoeXMuIENoZW0uIENoZW0uIFBoeXMuLCAyMSwgMTI4MzcgKDIwMTkpIC0gMjAxOSBQQ0NQIEhPVCBBcnRpY2xlc1wiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJRdWFudHVtIENoZW1pY2FsIEludmVzdGlnYXRpb24gb2YgdGhlIFRoZXJtYWwgRGVuaXRyb2dlbmF0aW9uIG9mIDEtUHlyYXpvbGluZVwiLFxuICAgIGF1dGhvcnM6IFwiUi4gUHJhZGhhbiwgYW5kIFUuIExvdXJkZXJhalwiLFxuICAgIGpvdXJuYWw6IFwiUGh5cy4gQ2hlbS4gQ2hlbS4gUGh5cy4sIDEyLCAyNzQ2OCAoMjAxNylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiSXNvbGF0aW9uIGFuZCBDaGFyYWN0ZXJpemF0aW9uIG9mIFJlZ2lvaXNvbWVycyBvZiBQeXJhem9sZS1CYXNlZCBQYWxsYWRhY3ljbGVzIGFuZCBUaGVpciBVc2UgaW4gzrEtQWxreWxhdGlvbiBvZiBLZXRvbmVzIFVzaW5nIEFsY29ob2xzXCIsXG4gICAgYXV0aG9yczogXCJSLiBNYW1pZGFsYSwgUy4gU2Ftc2VyLCBOLiBTaGFybWEsIFUuIExvdXJkZXJhaiwgYW5kIEsuIFZlbmthdGFzdWJiYWlhaFwiLFxuICAgIGpvdXJuYWw6IFwiT3JnYW5vbWV0YWxsaWNzLCAzNiwgMzM0MyAoMjAxNylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQ2xhc3NpY2FsIER5bmFtaWNzIFNpbXVsYXRpb25zIG9mIERpc3NvY2lhdGlvbiBvZiBQcm90b25hdGVkIFRyeXB0b3BoYW4gaW4gdGhlIEdhcyBQaGFzZVwiLFxuICAgIGF1dGhvcnM6IFwiWS4gS3Jpc2huYW4sIE4uIFNoYXJtYSwgVS4gTG91cmRlcmFqLCBhbmQgTS4gUGFyYW5qb3RoeVwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQSwgMTIxLCA0Mzg5ICgyMDE3KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJUaW1lLURlcGVuZGVudCBEZW5zaXR5IEZ1bmN0aW9uYWwgVGhlb3JldGljYWwgSW52ZXN0aWdhdGlvbiBvZiBQaG90b2luZHVjZWQgRXhjaXRlZC1TdGF0ZSBJbnRyYW1vbGVjdWxhciBEdWFsIFByb3RvbiBUcmFuc2ZlciBpbiBEaWZvcm15bCBEaXB5cnJvbWV0aGFuZXNcIixcbiAgICBhdXRob3JzOiBcIlIuIFByYWRoYW4sIEEuIEsuIEhhcnNoYW4sIEcuIFMuIEsuIENoYW5kcmlrYSwgQS4gU3Jpbml2YXNhbiwgYW5kIFUuIExvdXJkZXJhalwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQSwgMTIwLCA5ODk0ICgyMDE2KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJNZWNoYW5pc21zIGFuZCBEeW5hbWljcyBvZiBQcm90b25hdGlvbiBhbmQgTGl0aGlhdGlvbiBvZiBGZXJyb2NlbmVcIixcbiAgICBhdXRob3JzOiBcIk4uIFNoYXJtYSwgSi4gSy4gQWpheSwgSy4gVmVua2F0YXN1YmJhaWFoLCBhbmQgVS4gTG91cmRlcmFqXCIsXG4gICAgam91cm5hbDogXCJQaHlzLiBDaGVtLiBDaGVtLiBQaHlzLiwgMTcsIDIyMjA0ICgyMDE1KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJQaG90b2Vub2xpemF0aW9uIHZpYSBFeGNpdGVkIFN0YXRlIERvdWJsZSBQcm90b24gVHJhbnNmZXIgSW5kdWNlcyAndHVybiBvbicgRmx1b3Jlc2NlbmNlIGluIERpZm9ybXlsIERpYXJ5bCBEaXB5cnJvbWV0aGFuZVwiLFxuICAgIGF1dGhvcnM6IFwiSy4gQy4gRy4gU3JlZWRldmksIEEuIFAuIFRob21hcywgSy4gSC4gQXBhcm5hLCBSLiBQcmFkaGFuLCBNLiBMLiBQLiBSZWRkeSwgVS4gTG91cmRlcmFqLCBhbmQgQS4gU3Jpbml2YXNhblwiLFxuICAgIGpvdXJuYWw6IFwiQ2hlbS4gQ29tbS4sIDUwLCA4NjY3ICgyMDE0KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJUaGUgVkVOVVMvTldDaGVtIFNvZnR3YXJlIFBhY2thZ2UuIFRpZ2h0IENvdXBsaW5nIGJldHdlZW4gQ2hlbWljYWwgRHluYW1pY3MgU2ltdWxhdGlvbnMgYW5kIEVsZWN0cm9uaWMgU3RydWN0dXJlIFRoZW9yeVwiLFxuICAgIGF1dGhvcnM6IFwiVS4gTG91cmRlcmFqLCBSLiBTdW4sIFMuIEMuIEtvaGFsZSwgRy4gTC4gQmFybmVzLCBXLiBBLiBkZSBKb25nLCBULiBMLiBXaW5kdXMsIGFuZCBXLiBMLiBIYXNlXCIsXG4gICAgam91cm5hbDogXCJDb21wLiBQaHlzLiBDb21tLiwgMTg1LCAxMDc0ICgyMDE0KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJNb2RlbGluZyB0aGUgRm9ybWFsZGVoeWRlLUdyYXBoZW5lIEludGVyYWN0aW9uIFVzaW5nIGEgRm9ybWFsZGVoeWRlLVB5cmVuZSBTeXN0ZW1cIixcbiAgICBhdXRob3JzOiBcIkwuIFMuIERvZGRhIGFuZCBVLiBMb3VyZGVyYWpcIixcbiAgICBqb3VybmFsOiBcIlBoeXMuIENoZW0uIENoZW0uIFBoeXMuIDE1LCAxNzQ3OSAoMjAxMylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiU2ltdWxhdGlvbiBTdHVkaWVzIG9mIHRoZSBDbOKBuyArIENIM0kgU04yIE51Y2xlb3BoaWxpYyBTdWJzdGl0dXRpb24gUmVhY3Rpb246IENvbXBhcmlzb24gd2l0aCBJb24gSW1hZ2luZyBFeHBlcmltZW50c1wiLFxuICAgIGF1dGhvcnM6IFwiSi4gWmhhbmcsIFUuIExvdXJkZXJhaiwgUi4gU3VuLCBKLiBNaWtvc2NoLCBSLiBXZXN0ZXIsIGFuZCBXLiBMLiBIYXNlXCIsXG4gICAgam91cm5hbDogXCJKLiBDaGVtLiBQaHlzLiwgMTM4LCAxNDMwOCAoMjAxMylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQ2hlbWljYWwgRHluYW1pY3MgU2ltdWxhdGlvbnMgb2YgQ08yIGluIHRoZSBHcm91bmQgYW5kIEZpcnN0IEV4Y2l0ZWQgQmVuZCBTdGF0ZXMgQ29sbGlkaW5nIHdpdGggYSBQZXJmbHVvcmluYXRlZCBTZWxmLUFzc2VtYmxlZCBNb25vbGF5ZXJcIixcbiAgICBhdXRob3JzOiBcIkouIEouIE5vZ3VlaXJhLCBTLiBBLiBWYXpxdWV6LCBVLiBMb3VyZGVyYWosIFcuIEwuIEhhc2UsIGFuZCBFLiBNYXJ0aW5lei1OdW5lelwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQy4sIDExNCwgMTg0NDU1ICgyMDEwKVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJIaWdoZXItYWNjdXJhY3kgU2NoZW1lcyBmb3IgQXBwcm94aW1hdGluZyB0aGUgSGVzc2lhbiBmcm9tIEVsZWN0cm9uaWMgU3RydWN0dXJlIENhbGN1bGF0aW9ucyBpbiBDaGVtaWNhbCBEeW5hbWljcyBTaW11bGF0aW9uc1wiLFxuICAgIGF1dGhvcnM6IFwiSC4gV3UsIE0uIFJhaG1hbiwgSi4gV2FuZywgVS4gTG91cmRlcmFqLCBXLiBMLiBIYXNlLCBhbmQgWS4gWmh1YW5nXCIsXG4gICAgam91cm5hbDogXCJKLiBDaGVtLiBQaHlzLiwgMTMzLCAwNzQxMDEgKDIwMTApXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIktpbmVtYXRpY2FsbHkgQ29tcGxldGUgQ2hlbWljYWwgUmVhY3Rpb24gRHluYW1pY3NcIixcbiAgICBhdXRob3JzOiBcIlMuIFRyaXBwZWwsIE0uIFN0ZWksIFIuIE90dG8sIFAuIEhsYXZlbmthLCBKLiBNaWtvc2NoLCBDLiBFaWNoaG9ybiwgVS4gTG91cmRlcmFqLCBKLiBYLiBaaGFuZywgVy4gTC4gSGFzZSwgTS4gV2VpZGVtw7xsbGVyLCBhbmQgUi4gV2VzdGVyXCIsXG4gICAgam91cm5hbDogXCJKLiBQaHlzLjogQ29uZi4gU2VyLCAxOTQsIDAxMjA0NiAoMjAwOSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiVGhlb3JldGljYWwgSW52ZXN0aWdhdGlvbiBvZiBNZWNoYW5pc21zIGZvciB0aGUgR2FzLVBoYXNlIFVuaW1vbGVjdWxhciBEZWNvbXBvc2l0aW9uIG9mIERNTVBcIixcbiAgICBhdXRob3JzOiBcIkwuIFlhbmcsIFIuIE0uIFNocm9sbCwgSi4gWmhhbmcsIFUuIExvdXJkZXJhaiwgVy4gTC4gSGFzZVwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQSwgMTEzLCAxMzc2MiAoMjAwOSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQ3ljbG9oZXhhbmUgSXNvbWVyaXphdGlvbi4gVW5pbW9sZWN1bGFyIER5bmFtaWNzIG9mIHRoZSBUd2lzdCBCb2F0IEludGVybWVkaWF0ZVwiLFxuICAgIGF1dGhvcnM6IFwiSy4gS2FraGlhbmksIFUuIExvdXJkZXJhaiwgVy4gSHUsIEQuIEJpcm5leSwgYW5kIFcuIEwuIEhhc2VcIixcbiAgICBqb3VybmFsOiBcIkouIFBoeXMuIENoZW0uIEEsIDExMywgNDU3MCAoMjAwOSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQSBVYmlxdWl0b3VzIFRvb2wgZm9yIEVkdWNhdGlvbiBpbiBDaGVtaWNhbCBEeW5hbWljcyBTaW11bGF0aW9uc1wiLFxuICAgIGF1dGhvcnM6IFwiWS4gWmh1YW5nLCBXLiBMLiBIYXNlLCBQLiBLaGFka2EsIFUuIExvdXJkZXJhaiwgYW5kIFMuIEJhaWR5YVwiLFxuICAgIGpvdXJuYWw6IFwiVWJpcXVpdG91cyBMZWFybmluZzogQW4gSW50ZXJuYXRpb25hbCBKb3VybmFsLCAxLCA1NyAoMjAwOSlcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiVGhlb3JldGljYWwgYW5kIENvbXB1dGF0aW9uYWwgU3R1ZGllcyBvZiBOb24tUlJLTSBVbmltb2xlY3VsYXIgRHluYW1pY3NcIixcbiAgICBhdXRob3JzOiBcIlUuIExvdXJkZXJhaiBhbmQgVy4gTC4gSGFzZVwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQSwgMTEzLCAyMjM2ICgyMDA5KS4gQ2VudGVubmlhbCBGZWF0dXJlIEFydGljbGVcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiUXVhbnR1bSBDaGVtaWNhbCBDYWxjdWxhdGlvbnMgb2YgdGhlIENsICsgQ0gzSSBQb3RlbnRpYWwgRW5lcmd5IFN1cmZhY2VcIixcbiAgICBhdXRob3JzOiBcIkouIFguIFpoYW5nLCBVLiBMb3VyZGVyYWosIFMuIFYuIEFkZGVwYWxsaSwgVy4gQS4gZGVKb25nLCBhbmQgVy4gTC4gSGFzZVwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQSwgMTEzLCAxOTc2ICgyMDA5KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJQb3RlbnRpYWwgRW5lcmd5IFN1cmZhY2UgYW5kIFVuaW1vbGVjdWxhciBEeW5hbWljcyBvZiBTdHJldGNoZWQgbi1CdXRhbmVcIixcbiAgICBhdXRob3JzOiBcIlUuIExvdXJkZXJhaiwgSi4gTC4gTWNBZmVlLCBhbmQgVy4gTC4gSGFzZVwiLFxuICAgIGpvdXJuYWw6IFwiSi4gQ2hlbS4gUGh5cy4sIDEyOSwgMDk0NzAxICgyMDA4KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJBIEdyaWQtQmFzZWQgQ3liZXIgSW5mcmFzdHJ1Y3R1cmUgZm9yIEhpZ2ggUGVyZm9ybWFuY2UgQ2hlbWljYWwgRHluYW1pY3MgU2ltdWxhdGlvbnNcIixcbiAgICBhdXRob3JzOiBcIksuIFByYXNoYW50LCBZLiBaaHVhbmcsIFUuIExvdXJkZXJhaiwgYW5kIFcuIEwuIEhhc2VcIixcbiAgICBqb3VybmFsOiBcIkpvdXJuYWwgb2YgU3lzdGVtaWNzLCBDeWJlcm5ldGljcyBhbmQgSW5mb3JtYXRpY3MsIDYsIDEwICgyMDA4KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJDbGFzc2ljYWwgVHJhamVjdG9yeSBTaW11bGF0aW9ucyBvZiBQb3N0LVRyYW5zaXRpb24gU3RhdGUgRHluYW1pY3NcIixcbiAgICBhdXRob3JzOiBcIlUuIExvdXJkZXJhaiwgSy4gUGFyaywgYW5kIFcuIEwuIEhhc2VcIixcbiAgICBqb3VybmFsOiBcIkludC4gUmV2LiBQaHlzLiBDaGVtLiwgMjcsIDM2MSAoMjAwOClcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQ2hlbWljYWwgRHluYW1pY3MgU2ltdWxhdGlvbnMgb2YgRW5lcmd5IFRyYW5zZmVyIGluIENvbGxpc2lvbnMgb2YgUHJvdG9uYXRlZCBQZXB0aWRlLUlvbnMgd2l0aCBQZXJmbHVvcmluYXRlZCBBbGt5bHRoaW9sIFNlbGYtQXNzZW1ibGVkIE1vbm9sYXllciBTdXJmYWNlc1wiLFxuICAgIGF1dGhvcnM6IFwiTC4gWWFuZywgTy4gQS4gTWF6eWFyLCBVLiBMb3VyZGVyYWosIEouIFdhbmcsIE0uIFQuIFJvZGdlcnMsIEUuIE1hcnRpbmV6LU51bmV6LCBTLiBWLiBBZGRlcGFsbGksIGFuZCBXLiBMLiBIYXNlXCIsXG4gICAgam91cm5hbDogXCJKLiBQaHlzLiBDaGVtLiBDLCAxMTIsIDkzNzcgKDIwMDgpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkltYWdpbmcgTnVjbGVvcGhpbGljIFN1YnN0aXR1dGlvbiBEeW5hbWljc1wiLFxuICAgIGF1dGhvcnM6IFwiSi4gTWlrb3NjaCwgUy4gVHJpcHBlbCwgQy4gRWljaGhvcm4sIFIuIE90dG8sIFUuIExvdXJkZXJhaiwgSi4gWC4gWmhhbmcsIFcuIEwuIEhhc2UsIE0uIFdlaWRlbXVsbGVyLCBhbmQgUi4gV2VzdGVyXCIsXG4gICAgam91cm5hbDogXCJTY2llbmNlLCAzMTksIDE4MyAoMjAwOClcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiUmVwcmVzZW50aW5nIGFuZCBTZWxlY3RpbmcgVmlicmF0aW9uYWwgQW5ndWxhciBNb21lbnR1bSBTdGF0ZXMgZm9yIFF1YXNpY2xhc3NpY2FsIFRyYWplY3RvcnkgQ2hlbWljYWwgRHluYW1pY3MgU2ltdWxhdGlvbnNcIixcbiAgICBhdXRob3JzOiBcIlUuIExvdXJkZXJhaiwgRS4gTWFydGluZXotTnVuZXosIGFuZCBXLiBMLiBIYXNlXCIsXG4gICAgam91cm5hbDogXCJKLiBQaHlzLiBDaGVtLiBBLCAxMTEsIDEwMjkyICgyMDA3KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJBIERpcmVjdCBEeW5hbWljcyBUcmFqZWN0b3J5IFN0dWR5IG9mIEbigbsgKyBDSDNPT0ggUmVhY3RpdmUgQ29sbGlzaW9ucyBSZXZlYWxzIGEgTWFqb3IgTm9uLUlSQyBSZWFjdGlvbiBQYXRoXCIsXG4gICAgYXV0aG9yczogXCJKLiBHLiBMb3BleiwgRy4gVmF5bmVyLCBVLiBMb3VyZGVyYWosIFMuIFYuIEFkZGVwYWxsaSwgUy4gS2F0bywgVy4gQS4gZGVKb25nLCBULiBMLiBXaW5kdXMsIGFuZCBXLiBMLiBIYXNlXCIsXG4gICAgam91cm5hbDogXCJKLiBBbS4gQ2hlbS4gU29jLiAxMjksIDk5NzYgKDIwMDcpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkRpcmVjdCBEeW5hbWljcyBTaW11bGF0aW9ucyB1c2luZyBIZXNzaWFuLWJhc2VkIFByZWRpY3Rvci1jb3JyZWN0b3IgSW50ZWdyYXRpb24gQWxnb3JpdGhtc1wiLFxuICAgIGF1dGhvcnM6IFwiVS4gTG91cmRlcmFqLCBLLiBTb25nLCBULiBMLiBXaW5kdXMsIFkuIFpodWFuZywgYW5kIFcuIEwuIEhhc2VcIixcbiAgICBqb3VybmFsOiBcIkouIENoZW0uIFBoeXMuLCAxMjYsIDA0NDEwNSAoMjAwNylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiQWIgaW5pdGlvIFF1YW50dW0gQ2hlbWljYWwgSW52ZXN0aWdhdGlvbiBvZiB0aGUgR3JvdW5kIGFuZCBFeGNpdGVkIFN0YXRlcyBvZiBTYWxpY3lsaWMgQWNpZCBEaW1lclwiLFxuICAgIGF1dGhvcnM6IFwiUy4gTWFoZXNod2FyeSwgVS4gTG91cmRlcmFqLCBhbmQgTi4gU2F0aHlhbXVydGh5XCIsXG4gICAgam91cm5hbDogXCJKLiBQaHlzLiBDaGVtLiBBLCAxMTAsIDEyNjYyICgyMDA2KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJHcm91bmQgYW5kIEV4Y2l0ZWQgc3RhdGVzIG9mIHRoZSBNb25vbWVyIGFuZCBEaW1lciBvZiBDZXJ0YWluIENhcmJveHlsaWMgQWNpZHNcIixcbiAgICBhdXRob3JzOiBcIlUuIExvdXJkZXJhaiwgSy4gR2lyaSwgYW5kIE4uIFNhdGh5YW11cnRoeVwiLFxuICAgIGpvdXJuYWw6IFwiSi4gUGh5cy4gQ2hlbS4gQSwgMTEwLCAyNzA5ICgyMDA2KVwiXG4gIH0sXG4gIHtcbiAgICB0aXRsZTogXCJEZXRlcm1pbmF0aW9uIG9mIFN0YWJpbGl0eSBhbmQgRGVncmFkYXRpb24gaW4gUG9seXNpbGFuZXMgYnkgYW4gRWxlY3Ryb25pYyBNZWNoYW5pc21cIixcbiAgICBhdXRob3JzOiBcIkEuIFNoYXJtYSwgVS4gTG91cmRlcmFqLCBEZWVwYWssIGFuZCBOLiBTYXRoeWFtdXJ0aHlcIixcbiAgICBqb3VybmFsOiBcIkouIFBoeXMuIENoZW0uIEIsIDExMCwgMTU4NjAgKDIwMDUpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkFiIGluaXRpbyBQb3RlbnRpYWwgRW5lcmd5IFN1cmZhY2Ugb2YgSGVGMiBpbiBpdHMgR3JvdW5kIEVsZWN0cm9uaWMgU3RhdGVcIixcbiAgICBhdXRob3JzOiBcIlUuIExvdXJkZXJhaiBhbmQgTi4gU2F0aHlhbXVydGh5XCIsXG4gICAgam91cm5hbDogXCJDaGVtLiBQaHlzLiwgMzA4LCAyNzcgKDIwMDUpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIlN0YWJpbGl0eSBpbiBQb2x5c2lsYW5lcyBmb3IgTGlnaHQgRW1pdHRpbmcgRGlvZGVzXCIsXG4gICAgYXV0aG9yczogXCJBLiBTaGFybWEsIFUuIExvdXJkZXJhaiwgRGVlcGFrLCBOLiBTYXRoeWFtdXJ0aHksIGFuZCBNLiBLYXRpeWFyXCIsXG4gICAgam91cm5hbDogXCJDb21wLiBNYXQuIFNjaS4sIDMzLCAyMDYgKDIwMDUpXCJcbiAgfSxcbiAge1xuICAgIHRpdGxlOiBcIkNvbmZvcm1hdGlvbmFsIENvbnRyb2wgYW5kIFBob3RvZW5vbGl6YXRpb24gb2YgUHlyaWRpbmUtMy1jYXJib3hhbGRlaHlkZXMgaW4gdGhlIFNvbGlkIFN0YXRlOiBTdGFiaWxpemF0aW9uIG9mIFBob3RvZW5vbHMgdmlhIEh5ZHJvZ2VuIEJvbmRpbmcgYW5kIEVsZWN0cm9uaWMgQ29udHJvbFwiLFxuICAgIGF1dGhvcnM6IFwiUC4gTWFsLCBVLiBMb3VyZGVyYWosIFBhcnZlZW4sIFAuIFZlbnVnb3BhbGFuLCBKLiBOLiBNb29ydGh5LCBhbmQgTi4gU2F0aHlhbXVydGh5XCIsXG4gICAgam91cm5hbDogXCJKLiBPcmcuIENoZW0uLCA2OCwgMzQ0NiAoMjAwMylcIlxuICB9LFxuICB7XG4gICAgdGl0bGU6IFwiVGltZS1kZXBlbmRlbnQgRGVuc2l0eSBGdW5jdGlvbmFsIFRoZW9yZXRpY2FsIFN0dWR5IG9mIExvdyBMeWluZyBFeGNpdGVkIFN0YXRlcyBvZiBGMlwiLFxuICAgIGF1dGhvcnM6IFwiVS4gTG91cmRlcmFqLCBNYW5vaiBLLiBIYXJib2xhIGFuZCBOLiBTYXRoeWFtdXJ0aHlcIixcbiAgICBqb3VybmFsOiBcIkNoZW0uIFBoeXMuIExldHQuLCA4OCwgMzY2ICgyMDAyKVwiXG4gIH1cbl07Il19

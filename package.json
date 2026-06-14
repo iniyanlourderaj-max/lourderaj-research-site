@@ -1,0 +1,10 @@
+{
+  "name": "lourderaj-research-react",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix lourderaj-site run dev",
+    "build": "npm --prefix lourderaj-site run build",
+    "lint": "npm --prefix lourderaj-site run lint",
+    "preview": "npm --prefix lourderaj-site run preview"
+  }
+}
